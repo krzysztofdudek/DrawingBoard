@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "drawing-board",
+  "version": "0.1.0",
+  "description": "A skill for coding agents: any request is designed into the application that exists, then into its architecture and its Lawcheck law, before anyone writes code.",
+  "author": {
+    "name": "Krzysztof Dudek",
+    "url": "https://github.com/krzysztofdudek"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/krzysztofdudek/DrawingBoard",
+  "repository": "https://github.com/krzysztofdudek/DrawingBoard",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Drawing Board"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "drawing-board-marketplace",
+  "owner": {
+    "name": "Krzysztof Dudek"
+  },
+  "metadata": {
+    "description": "A skill for coding agents: any request is designed into the application that exists, then into its architecture and its Lawcheck law, before anyone writes code."
+  },
+  "plugins": [
+    {
+      "name": "drawing-board",
+      "source": "./",
+      "description": "A skill for coding agents: any request is designed into the application that exists, then into its architecture and its Lawcheck law, before anyone writes code."
+    }
+  ]
+}
