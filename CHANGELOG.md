@@ -1,10 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 (YYYY-MM-DD)
 
 ### Before you upgrade
 
-- Put the new lines into the file your agents read, `AGENTS.md` or `CLAUDE.md`, in the place of the old ones that name your design, architecture and law. They now begin with "Before you write code for a feature or a change, open the skill drawing-board". The README has them in full. The agent does not replace the old lines for you, because they already name the skill. With the old ones agents opened it only when an order told them to.
+- **Swap the old lines in `AGENTS.md` or `CLAUDE.md` for the new ones.** The old ones say "Changes start there, with the skill drawing-board". The new ones begin with "Before you write code for a feature or a change, open the skill drawing-board", and [the README has them in full](https://github.com/krzysztofdudek/DrawingBoard#set-this-up-first). With the old lines agents opened the skill only when a request named it. The agent does not swap them for you, because the old ones name the skill too.
 - The page of input is gone. If you have one that nobody has built yet, move what it says under `Stays` and `Done` into the design, and delete the page.
 - Every change that is not small now needs a reader who did not write the design. Let your agent start a second agent, or be ready to name somebody. Without a reader that part waits without code, and the agent goes on with the rest.
 
@@ -13,7 +13,7 @@
 - Before the code of a change that is not small, somebody who did not write the design tries to refute it. When the law changed, they also plant five mistakes of their own that it should refuse. The skill has the order to give them, word for word.
 - A limit for the size of a design: 5,000 new words, with the command that counts them. The agent cuts a bigger one and waits with the rest until the first part has code.
 - A place for remarks that come while the design is being written: `## Open remarks` at its end. The design does not land while that heading is there.
-- The check for small changes asks a third question: does anybody lose something they use? A change that makes your product stricter or looser no longer passes as small because the law has room for it.
+- The check for small changes asks a third question: does anybody lose something they use? A change that makes your product stricter or looser no longer passes as small because the law has room for it. The agent holds that part back and asks you, so you may get a question where you expected finished code.
 - Steps for taking a feature out, with its tests, evidence and pictures, and for the types of the law that leave with it.
 - One table for many requests on one surface, such as the options of a command.
 - A place for the new text of a page that your product prints, such as its help, until the code is there.
@@ -26,7 +26,7 @@
 - A change that the law has room for needs only the last part of the page on architecture and law.
 - When you ask for a feature to go, or for stored data to be deleted, and your words name exactly that and show you know whether it can come back, the agent no longer asks you again.
 - One command, down from two, shows whether a builder changed the law or waived a rule.
-- When you want no law, the agent writes that down and does not ask again.
+- In a project without a law the agent asks whether you want one only when a change needs it. When you say no, it writes that down and does not ask again.
 - In a repository you share with others the agent asks before it adds its lines to `AGENTS.md` or `CLAUDE.md`.
 - The skill is about 900 words, down from 1,400. The page on architecture and law is longer, so a change that needs both reads about 2,300 words, down from 2,600.
 

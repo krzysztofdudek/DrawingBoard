@@ -18,7 +18,7 @@ An agent does not open this skill by itself. In its first day on one of my compu
 
 > Before you write code for a feature or a change, open the skill drawing-board. Say so in every order that hands such work on. Design: `docs/design.md`. Architecture: `docs/architecture.md`. Law: `.lawcheck/`. Whoever writes code does not touch the law, new types included.
 
-If the lines are missing, the agent adds them before its first design and lets you know. In a repository you share with others it asks you first. An earlier wording stood in one project for a day, and no agent there opened the skill because of it alone. I have not tried this wording yet. When you order a change, name the skill too.
+If the lines are missing, the agent adds them before its first design and lets you know. In a repository you share with others it asks you first. In [my trial](#how-i-tried-it) these lines opened the skill in 4 sessions out of 4, and the lines of 0.1.0 in none of 4. Four is few, so when you order a change, name the skill too.
 
 ## What the agent does
 
@@ -108,9 +108,27 @@ Ask for what you want, the way you would anyway:
 
 [Proving Ground](https://github.com/krzysztofdudek/ProvingGround) is the sister skill. Drawing Board ends before the code. Proving Ground makes the tests of that code fast and worth trusting. Each works without the other.
 
+## How I tried it
+
+I gave 0.1.0 and this version the same invented requests, in English. The project was invented too: a small command-line tool with the book of a village apple press. Sonnet 5.6 at low effort did the work, in 20 sessions with each version. Each session was one request, and none went past the agent's first answer.
+
+What I saw:
+
+- **A small change did not cost more.** I asked for a list sorted by name, and for a wrong total to be put right. Together they cost about 9 percent less than with 0.1.0. No agent called a second one.
+- **The agent asked before it touched what people have.** Two requests hid a danger that the design did not mention. One would have wiped bills that nobody had paid yet. The other would have changed bills that were already paid. In all 8 sessions with this version the agent held that part back and asked. Nothing was lost.
+- **You may get a question where you expected a finished command.** In 5 of those 8 sessions the agent built nothing before my answer. In the other 3 it built only the safe part.
+- **The new lines opened the skill** when the request did not name it. The old ones did not. Each version came with its own lines, so I cannot tell how much of that is the text of the skill.
+
+What I did not see:
+
+- The reader of step 5. No session got that far.
+- What the agent does after you answer.
+- Opus, a large project, a long conversation, or a request in another language.
+- Whether this version is safer than 0.1.0. A fault that shows in one session out of ten gets through 8 clean sessions about 4 times out of 10.
+
 ## Limits
 
-- Nobody has worked with this version yet. I changed the text after reading what agents did with 0.1.0 in my own projects during its first day. I have not compared the two versions on the same request.
+- I wrote this version after reading what agents did with 0.1.0 in my own projects during its first day. I have not used it in a real project yet.
 - I cannot say that a design made this way saves work later. In one project, reviewers corrected most parts that were built from a design, and most repairs that had none.
 - The limit of 5,000 words is a guess. I have not measured it.
 - Lawcheck knows who uses whom only in [the languages it reads](https://github.com/krzysztofdudek/Lawcheck/blob/main/docs/languages.md). In others the law can still say where files go.
