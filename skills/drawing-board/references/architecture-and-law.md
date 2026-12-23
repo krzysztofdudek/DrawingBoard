@@ -4,7 +4,7 @@ For a change that needs more than the law has room for.
 
 ## When something is missing
 
-- **No law:** ask the owner once whether to have one, and go on: until then the document alone says what goes where. A no goes into the lines of `AGENTS.md` as `Law: none`, so that nobody asks again. The skill `lawcheck:setup` writes a law from the code. A new project gets its law from its first design: start from the example of [Proving Ground](https://github.com/krzysztofdudek/ProvingGround) and add a type for `offers.ts` (below).
+- **No law:** ask the owner once whether to have one, and go on: until then the document alone says what goes where. A no goes into the lines of `AGENTS.md` as `Law: none`, so that nobody asks again. The skill `lawcheck:setup` writes a law from the code. A new project gets its law from its first design: start from the example of [Proving Ground](https://github.com/krzysztofdudek/ProvingGround) and add a type for `offers.ts` (below), also to the list of `use-case`.
 - **A law without a document:** write one line for each type and rule: what it is for, or that nobody knows.
 
 ## Find what changed
@@ -24,7 +24,7 @@ Then change the document and the law together. When the design needs a looser la
 
 This is for a new application. An old one keeps its shape, and a new area in it looks like its best neighbour. Reshaping it is a request of its own.
 
-- **A hexagon.** What the product knows and decides stands inside. Everything outside it, the clock included, sits behind a port that the inside owns.
+- **A hexagon.** What the product knows and decides stands inside. Everything outside it, the clock included, sits behind a port that the inside owns. With Proving Ground in the project, a new port also needs a simulated side and a contract.
 - **Areas are parts of their own.** `src/<area>/` holds all the layers of one part of the product. Other areas see one file of it, `offers.ts`, and of two areas only one uses the other.
 - **One responsibility.** The `about` of a type is one sentence that is true of all its files. A file that needs an "and" in it is two files.
 - **The path says what a file is.** No `utils`, `helpers` or `common`: such a folder takes anything, so the law always finds room in it.

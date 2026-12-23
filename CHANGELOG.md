@@ -21,9 +21,9 @@
 
 ### Changed
 
-- On a small gap in the design, such as one more way to sort a list, the builder no longer stops. The builder takes the cautious answer, writes it into the design in the same change and lists it for you. The builder still stops when the law would have to change, when it takes a new screen, command, file format or stored field, or when somebody would lose something.
+- On a small gap in the design, such as one more way to sort a list, the builder no longer stops. The builder takes the cautious answer, writes it into the design in the same change and lists it for you. The builder still stops when the law would have to change, when it takes a new screen, command, file format or stored field, when it costs money or reaches people outside, or when somebody would lose something.
 - Whoever builds gets three lines: where in the design, which commit of the law, and what was decided without asking you. What else a builder needs stands in the design.
-- A change that the law has room for no longer needs the page on architecture and law.
+- A change that the law has room for needs only the last part of the page on architecture and law.
 - When you ask for a feature to go, or for stored data to be deleted, and your words name exactly that and show you know whether it can come back, the agent no longer asks you again.
 - One command, down from two, shows whether a builder changed the law or waived a rule.
 - When you want no law, the agent writes that down and does not ask again.
