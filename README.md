@@ -14,23 +14,23 @@ Now a request goes through design and architecture first. The rules are in the r
 
 ## Set this up first
 
-An agent does not open this skill by itself. In my first two days with it, agents opened it 20 times, and each time an order had told them to. So put this into the file your agents read, `AGENTS.md` or `CLAUDE.md`, with your own paths:
+An agent does not open this skill by itself. In its first day on one of my computers agents opened it 20 times, and each time an order had told them to. So put this into the file your agents read, `AGENTS.md` or `CLAUDE.md`, with your own paths:
 
 > Before you write code for a feature or a change, open the skill drawing-board. Say so in every order that hands such work on. Design: `docs/design.md`. Architecture: `docs/architecture.md`. Law: `.lawcheck/`. Whoever writes code does not touch the law, new types included.
 
-If the lines are missing, the skill tells the agent to add them and to let you know. I have not measured yet how often the lines alone are enough. When you order a change, name the skill too.
+If the lines are missing, the agent adds them before its first design and lets you know. In a repository you share with others it asks you first. An earlier wording stood in one project for a day, and no agent there opened the skill because of it alone. I have not tried this wording yet. When you order a change, name the skill too.
 
 ## What the agent does
 
-1. **It checks whether the change is small.** The design already says it, the law has room for it, and nobody loses anything they use. Then the agent builds it and skips the rest.
+1. **It checks whether the change is small.** The design already says it, the law has room for it, and nobody loses anything they use. Then the agent builds it and skips the rest. One more way to sort a list is small too: the agent builds it, writes it into the design and tells you. A new screen, command, file format or stored field is not small.
 2. **It takes the requests together.** Two people who want something from the same screen get one design.
 3. **It designs.** The project's own drawings, prototype or text change, and the old version goes. A command-line tool or a library has a design too: what you type and what comes back. A design may grow by 5,000 words at most. A bigger one is cut, and the first part gets its code before the next is designed.
-4. **It changes the architecture and the law.** The rules are for [Lawcheck](https://github.com/krzysztofdudek/Lawcheck). Each new one has a reason, and the agent plants a fault to see the rule catch it.
-5. **It hands the design to somebody who did not write it.** A fresh agent tries to show where the design fails, and plants mistakes that the law should refuse. I looked at five designs of mine that had such a reader. All five needed mending. In another project the law caught all 81 mistakes its author had thought of, and none of the 10 a stranger planted.
+4. **It changes the architecture and the law,** when they have no room for the design. The rules are for [Lawcheck](https://github.com/krzysztofdudek/Lawcheck). Each new one has a reason, and the agent plants a fault to see the rule catch it.
+5. **It hands the design to somebody who did not write it.** A fresh agent tries to show where the design fails. When the law changed, it also plants mistakes that the law should refuse. I looked at five designs of mine that had such a reader. All five needed mending. In another project the law caught all 81 mistakes its author had thought of, and none of the 10 a stranger planted. In a third project it caught 9 of a stranger's 12 simple ones.
 
 The skill ends there, and your project plans, builds and tests in its own way.
 
-The builder never changes the law. When the design is silent on something small, the builder takes the cautious answer and writes it into the design in the same change. The builder stops when the law would have to change, when you would see something the design does not show, or when data could be lost.
+The builder never changes the law. When the design is silent on something small, the builder takes the cautious answer and writes it into the design in the same change. The builder stops when the law would have to change, when it takes a new screen, command, file format or stored field, or when somebody would lose something they use or stored.
 
 ## What it looks like
 
@@ -91,7 +91,7 @@ agy plugin install https://github.com/krzysztofdudek/DrawingBoard
 
 I installed it in Claude Code, Copilot and Codex on Linux. A session in Claude Code found the skill. I ran no session in Copilot or Codex, and I have not tried Cursor or Antigravity at all.
 
-The law needs Lawcheck: `npm i -g lawcheck`. If your project has no law yet, the agent asks you once whether you want one.
+The law needs Lawcheck: `npm i -g lawcheck`. If your project has no law yet, the agent asks you once, when a change first needs one, and writes down a no.
 
 Then add the lines from [Set this up first](#set-this-up-first).
 
@@ -110,9 +110,9 @@ Ask for what you want, the way you would anyway:
 
 ## Limits
 
-- Nobody has worked with this version yet. I changed the text after reading what agents did with 0.1.0 in my own projects over two days. I have not compared the two versions on the same request.
+- Nobody has worked with this version yet. I changed the text after reading what agents did with 0.1.0 in my own projects during its first day. I have not compared the two versions on the same request.
 - I cannot say that a design made this way saves work later. In one project, reviewers corrected most parts that were built from a design, and most repairs that had none.
-- The limit of 5,000 words is my guess. It lies above four designs of mine, of 3,800 to 4,600 words, that had their code within a day.
+- The limit of 5,000 words is a guess. I have not measured it.
 - Lawcheck knows who uses whom only in [the languages it reads](https://github.com/krzysztofdudek/Lawcheck/blob/main/docs/languages.md). In others the law can still say where files go.
 - The two ready rules are written for paths like `src/<area>/`. Another layout needs them changed.
 

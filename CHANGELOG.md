@@ -4,13 +4,13 @@
 
 ### Before you upgrade
 
-- Put the new lines into the file your agents read, `AGENTS.md` or `CLAUDE.md`, in the place of the old ones that name your design, architecture and law. They now begin with "Before you write code for a feature or a change, open the skill drawing-board". The README has them in full. Without them agents opened the skill only when an order told them to.
+- Put the new lines into the file your agents read, `AGENTS.md` or `CLAUDE.md`, in the place of the old ones that name your design, architecture and law. They now begin with "Before you write code for a feature or a change, open the skill drawing-board". The README has them in full. The agent does not replace the old lines for you, because they already name the skill. With the old ones agents opened it only when an order told them to.
 - The page of input is gone. If you have one that nobody has built yet, move what it says under `Stays` and `Done` into the design, and delete the page.
-- Every change that is not small now needs a reader who did not write the design. Let your agent start a second agent, or be ready to name somebody. Without a reader the agent does not start the code.
+- Every change that is not small now needs a reader who did not write the design. Let your agent start a second agent, or be ready to name somebody. Without a reader that part waits without code, and the agent goes on with the rest.
 
 ### Added
 
-- Before any code, somebody who did not write the design tries to refute it and plants five mistakes of their own that the law should refuse. The skill has the order to give them, word for word.
+- Before the code of a change that is not small, somebody who did not write the design tries to refute it. When the law changed, they also plant five mistakes of their own that it should refuse. The skill has the order to give them, word for word.
 - A limit for the size of a design: 5,000 new words, with the command that counts them. The agent cuts a bigger one and waits with the rest until the first part has code.
 - A place for remarks that come while the design is being written: `## Open remarks` at its end. The design does not land while that heading is there.
 - The check for small changes asks a third question: does anybody lose something they use? A change that makes your product stricter or looser no longer passes as small because the law has room for it.
@@ -21,9 +21,14 @@
 
 ### Changed
 
-- On a small gap in the design the builder no longer stops. The builder takes the cautious answer, writes it into the design in the same change and lists it for you. The builder still stops when the law would have to change, when people would see something the design does not show, or when data could be lost.
+- On a small gap in the design, such as one more way to sort a list, the builder no longer stops. The builder takes the cautious answer, writes it into the design in the same change and lists it for you. The builder still stops when the law would have to change, when it takes a new screen, command, file format or stored field, or when somebody would lose something.
 - Whoever builds gets three lines: where in the design, which commit of the law, and what was decided without asking you. What else a builder needs stands in the design.
-- The skill is about 900 words, down from 1,400.
+- A change that the law has room for no longer needs the page on architecture and law.
+- When you ask for a feature to go, or for stored data to be deleted, and your words name exactly that and show you know whether it can come back, the agent no longer asks you again.
+- One command, down from two, shows whether a builder changed the law or waived a rule.
+- When you want no law, the agent writes that down and does not ask again.
+- In a repository you share with others the agent asks before it adds its lines to `AGENTS.md` or `CLAUDE.md`.
+- The skill is about 900 words, down from 1,400. The page on architecture and law is longer, so a change that needs both reads about 2,300 words, down from 2,600.
 
 ### Fixed
 
