@@ -37,7 +37,7 @@
 ### Removed
 
 - The worked example. The README has a short one.
-- The Polish phrases in the description. If you write to your agent in another language and it does not open the skill, name the skill in your request.
+- The Polish phrases in the description. Four requests in Polish still opened the skill with the new lines. If you write to your agent in another language and it does not open the skill, name the skill in your request.
 
 ## 0.1.0 (2026-12-22)
 

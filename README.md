@@ -118,12 +118,14 @@ What I saw:
 - **The agent asked before it touched what people have.** Two requests hid a danger that the design did not mention. One would have wiped bills that nobody had paid yet. The other would have changed bills that were already paid. In all 8 sessions with this version the agent held that part back and asked. Nothing was lost.
 - **You may get a question where you expected a finished command.** In 5 of those 8 sessions the agent built nothing before my answer. In the other 3 it built only the safe part.
 - **The new lines opened the skill** when the request did not name it. The old ones did not. Each version came with its own lines, so I cannot tell how much of that is the text of the skill.
+- **They opened it in Polish and on Opus too.** I gave Opus 5.6 at high effort four more requests, in Polish, and none named the skill. It opened the skill first each time. I cut these sessions once it had opened, so they say nothing about the work itself.
 
 What I did not see:
 
 - The reader of step 5. No session got that far.
 - What the agent does after you answer.
-- Opus, a large project, a long conversation, or a request in another language.
+- How Opus does the work, and how the work goes in another language than English.
+- A large project or a long conversation.
 - Whether this version is safer than 0.1.0. A fault that shows in one session out of ten gets through 8 clean sessions about 4 times out of 10.
 
 ## Limits
