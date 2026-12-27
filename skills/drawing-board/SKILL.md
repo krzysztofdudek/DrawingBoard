@@ -13,7 +13,7 @@ description: Use before any code for a new, changed or removed feature, and when
 2. **The law has room.** For each file new or given a new job, `lawcheck explain <path>` prints a type whose `about` is true of it and a `may use` that covers it, or no type, like its neighbours. No law: files like it stand there.
 3. **Nobody loses,** unless the design already says so. What people type or send still works, nothing stored gets lost, what was refused stays refused.
 
-All hold: build it.
+All hold: build it. Several builders at once first get the agreements of step 4.
 
 **A small gap:** the only request or case in its part fails just the first, and brings no new screen, command, file format, stored field or question for the owner. With the code, put the answer easiest to widen later into the design, or the README without one, and into your report.
 
@@ -45,7 +45,7 @@ One line each: who asks, their words, what for. What touches one part is one des
 
 Ask check 2 for each file the design needs. If one fails, or the design forbids something a rule can see, follow [the reference](references/architecture-and-law.md). Its [last part](references/architecture-and-law.md#before-it-lands) always holds.
 
-When several builders work at once, write down how their parts meet: the name each is called by, what it takes, gives back, and does when it cannot. These agreements are design, in the project's form for them, else in the architecture. A builder who needs them different takes the way back.
+When several builders work at once, write down who builds what and how the parts meet: the name each part is called by, what it takes, gives back, and does when it cannot. These agreements are design, in the project's form for them, else in the architecture, and bind until the parts are joined. A builder who needs them different, or finds them silent where two parts meet, takes the way back.
 
 ## 5. Somebody else tries to refute it
 

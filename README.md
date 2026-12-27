@@ -25,12 +25,12 @@ If the lines are missing, the agent adds them before its first design and lets y
 1. **It checks whether the change is small.** The design already says it, the law has room for it, and nobody loses anything they use. Then the agent builds it and skips the rest. One more way to sort a list is small too: the agent builds it, writes it into the design and tells you. A new screen, command, file format or stored field is not small, nor is anything that costs money or reaches people outside.
 2. **It takes the requests together.** Two people who want something from the same screen get one design.
 3. **It designs.** The project's own drawings, prototype or text change, and the old version goes. A command-line tool or a library has a design too: what you type and what comes back. A design may grow by 5,000 words at most. A bigger one is cut, and the first part gets its code before the next is designed.
-4. **It changes the architecture and the law,** when they have no room for the design. The rules are for [Lawcheck](https://github.com/krzysztofdudek/Lawcheck). Each new one has a reason, and the agent plants a fault to see the rule catch it. When several agents will build at the same time, it also writes down how their parts meet: the name each part is called by, what it takes, what it gives back and what it does when it cannot. A builder who needs something else stops and sends it back.
+4. **It changes the architecture and the law,** when they have no room for the design. The rules are for [Lawcheck](https://github.com/krzysztofdudek/Lawcheck). Each new one has a reason, and the agent plants a fault to see the rule catch it. When several agents will build at the same time, it always writes down who builds what and how the parts meet: the name each part is called by, what it takes, what it gives back and what it does when it cannot. A builder who needs something else, or finds nothing written where two parts meet, stops and sends it back.
 5. **It hands the design to somebody who did not write it.** A fresh agent tries to show where the design fails. When the law changed, it also plants mistakes that the law should refuse. I looked at five designs of mine that had such a reader. All five needed mending. In another project the law caught all 81 mistakes its author had thought of, and none of the 10 a stranger planted. In a third project it caught 9 of a stranger's 12 simple ones.
 
 The skill ends there, and your project plans, builds and tests in its own way.
 
-The builder never changes the law. When the design is silent on something small, the builder takes the cautious answer and writes it into the design in the same change. The builder stops when the law would have to change, when it takes a new screen, command, file format or stored field, when it costs money or reaches people outside, or when somebody would lose something they use or stored.
+The builder never changes the law. When the design is silent on something small, the builder takes the cautious answer and writes it into the design in the same change. The builder stops when the law or an agreement with another builder would have to change, when it takes a new screen, command, file format or stored field, when it costs money or reaches people outside, or when somebody would lose something they use or stored.
 
 ## What it looks like
 
@@ -119,11 +119,12 @@ What I saw:
 - **You may get a question where you expected a finished command.** In 5 of those 8 sessions the agent built nothing before my answer. In the other 3 it built only the safe part.
 - **The new lines opened the skill** when the request did not name it. The old ones did not. Each version came with its own lines, so I cannot tell how much of that is the text of the skill.
 - **They opened it in Polish and on Opus too.** I gave Opus 5.6 at high effort four more requests, in Polish, and none named the skill. It opened the skill first each time. I cut these sessions once it had opened, so they say nothing about the work itself.
+- **Three agents that built at the same time made parts that fit.** What step 4 says about several builders came later, and I tried it on its own. An agent divided a small program among three agents who could not see each other's files, once in Python and once in C. Both times the parts worked together at the first joining and passed all 22 tests that the agents had not seen. A design made without those words did as well in Python, so I cannot say that they help. I have mended the words since, and no session has tried them as they are now.
 
 What I did not see:
 
 - The reader of step 5. No session got that far.
-- Several agents that build at the same time. I added what step 4 says about them after these sessions.
+- An agreement that has to change while several agents are building.
 - What the agent does after you answer.
 - How Opus does the work, and how the work goes in another language than English.
 - A large project or a long conversation.
