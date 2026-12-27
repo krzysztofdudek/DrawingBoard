@@ -25,7 +25,7 @@ If the lines are missing, the agent adds them before its first design and lets y
 1. **It checks whether the change is small.** The design already says it, the law has room for it, and nobody loses anything they use. Then the agent builds it and skips the rest. One more way to sort a list is small too: the agent builds it, writes it into the design and tells you. A new screen, command, file format or stored field is not small, nor is anything that costs money or reaches people outside.
 2. **It takes the requests together.** Two people who want something from the same screen get one design.
 3. **It designs.** The project's own drawings, prototype or text change, and the old version goes. A command-line tool or a library has a design too: what you type and what comes back. A design may grow by 5,000 words at most. A bigger one is cut, and the first part gets its code before the next is designed.
-4. **It changes the architecture and the law,** when they have no room for the design. The rules are for [Lawcheck](https://github.com/krzysztofdudek/Lawcheck). Each new one has a reason, and the agent plants a fault to see the rule catch it.
+4. **It changes the architecture and the law,** when they have no room for the design. The rules are for [Lawcheck](https://github.com/krzysztofdudek/Lawcheck). Each new one has a reason, and the agent plants a fault to see the rule catch it. When several agents will build at the same time, it also writes down how their parts meet: the name each part is called by, what it takes, what it gives back and what it does when it cannot. A builder who needs something else stops and sends it back.
 5. **It hands the design to somebody who did not write it.** A fresh agent tries to show where the design fails. When the law changed, it also plants mistakes that the law should refuse. I looked at five designs of mine that had such a reader. All five needed mending. In another project the law caught all 81 mistakes its author had thought of, and none of the 10 a stranger planted. In a third project it caught 9 of a stranger's 12 simple ones.
 
 The skill ends there, and your project plans, builds and tests in its own way.
@@ -123,6 +123,7 @@ What I saw:
 What I did not see:
 
 - The reader of step 5. No session got that far.
+- Several agents that build at the same time. I added what step 4 says about them after these sessions.
 - What the agent does after you answer.
 - How Opus does the work, and how the work goes in another language than English.
 - A large project or a long conversation.

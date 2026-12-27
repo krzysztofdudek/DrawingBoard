@@ -16,6 +16,7 @@
 - The check for small changes asks a third question: does anybody lose something they use? A change that makes your product stricter or looser no longer passes as small because the law has room for it. The agent holds that part back and asks you, so you may get a question where you expected finished code.
 - Steps for taking a feature out, with its tests, evidence and pictures, and for the types of the law that leave with it.
 - One table for many requests on one surface, such as the options of a command.
+- When several agents will build at the same time, the design also says how their parts meet: the name each part is called by, what it takes, what it gives back and what it does when it cannot. It is in the repository before the code, like the law.
 - A place for the new text of a page that your product prints, such as its help, until the code is there.
 - Two warnings about the law: how long it may get, and what a new word costs in a rule that a model judges.
 
@@ -28,7 +29,7 @@
 - One command, down from two, shows whether a builder changed the law or waived a rule.
 - In a project without a law the agent asks whether you want one only when a change needs it. When you say no, it writes that down and does not ask again.
 - In a repository you share with others the agent asks before it adds its lines to `AGENTS.md` or `CLAUDE.md`.
-- The skill is about 900 words, down from 1,400. The page on architecture and law is longer, so a change that needs both reads about 2,300 words, down from 2,600.
+- The skill is about 950 words, down from 1,400. The page on architecture and law is longer, so a change that needs both reads about 2,400 words, down from 2,600.
 
 ### Fixed
 

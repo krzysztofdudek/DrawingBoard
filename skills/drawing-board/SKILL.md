@@ -45,15 +45,17 @@ One line each: who asks, their words, what for. What touches one part is one des
 
 Ask check 2 for each file the design needs. If one fails, or the design forbids something a rule can see, follow [the reference](references/architecture-and-law.md). Its [last part](references/architecture-and-law.md#before-it-lands) always holds.
 
+When several builders work at once, write down how their parts meet: the name each is called by, what it takes, gives back, and does when it cannot. These agreements are design, in the project's form for them, else in the architecture. A builder who needs them different takes the way back.
+
 ## 5. Somebody else tries to refute it
 
 A fresh agent or person gets the requests, documents, a copy of the repository and this, not your reasons:
 
-> Show where this fails. Follow each request as the person who asked, then as the builder. Run something that could prove wrong what it says of existing tools, files and data. Name the lines no request needs. If the law changed, plant five mistakes the architecture says it refuses, none from its list of faults, and run `lawcheck check` on each. For each failure: place, what happens, repair.
+> Show where this fails. Follow each request as the person who asked, then as each builder alone. Run something that could prove wrong what it says of existing tools, files and data. Name the lines no request needs. If the law changed, plant five mistakes the architecture says it refuses, none from its list of faults, and run `lawcheck check` on each. For each failure: place, what happens, repair.
 
 Mend it. The reader checks your mending once; what stays open goes to the owner or out of this change. Cannot start one? Ask whoever ordered the work.
 
-Design, architecture, law and faults land together. The commit names the requests, findings and their outcome.
+Design, architecture, agreements, law and faults land together. The commit names the requests, findings and their outcome.
 
 ## Hand over
 
@@ -64,6 +66,8 @@ Design: docs/design.md, "Texts"
 Law: 7de5059, the last commit that changed design or law
 Decided without asking: texts leave at 18:00
 ```
+
+With several builders, `Design` also says where their agreements stand.
 
 When code comes back, judge gaps by the three checks. With a law, `lawcheck check --base <Law>` passes, and its notes name only waivers and law changes from the order or landed since.
 
