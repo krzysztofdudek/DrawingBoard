@@ -24,7 +24,7 @@ If the lines are missing, the agent adds them before its first design and lets y
 
 1. **It checks whether the change is small.** The design already says it, the law has room for it, and nobody loses anything they use. Then the agent builds it and skips the rest. One more way to sort a list is small too: the agent builds it, writes it into the design and tells you. A new screen, command, file format or stored field is not small, nor is anything that costs money or reaches people outside.
 2. **It takes the requests together.** Two people who want something from the same screen get one design.
-3. **It designs.** The project's own drawings, prototype or text change, and the old version goes. A command-line tool or a library has a design too: what you type and what comes back. A design may grow by 5,000 words at most. A bigger one is cut, and the first part gets its code before the next is designed.
+3. **It designs.** If your product has a map, the agent reads it first. The design then says what does something like it already and where the new thing stands. The project's own drawings, prototype or text change, and the old version goes. A new look is drawn with the real screens of your application, on a branch. A command-line tool or a library has a design too: what you type and what comes back. A design may grow by 5,000 words at most. A bigger one is cut, and the first part gets its code before the next is designed.
 4. **It changes the architecture and the law,** when they have no room for the design. The rules are for [Lawcheck](https://github.com/krzysztofdudek/Lawcheck). Each new one has a reason, and the agent plants a fault to see the rule catch it. When several agents will build at the same time, it always writes down who builds what and how the parts meet: the name each part is called by, what it takes, what it gives back and what it does when it cannot. A builder who needs something else, or finds nothing written where two parts meet, stops and sends it back.
 5. **It hands the design to somebody who did not write it.** A fresh agent tries to show where the design fails. When the law changed, it also plants mistakes that the law should refuse. I looked at five designs of mine that had such a reader. All five needed mending. In another project the law caught all 81 mistakes its author had thought of, and none of the 10 a stranger planted. In a third project it caught 9 of a stranger's 12 simple ones.
 
@@ -106,16 +106,16 @@ Ask for what you want, the way you would anyway:
 
 ## Beside Proving Ground
 
-[Proving Ground](https://github.com/krzysztofdudek/ProvingGround) is the sister skill. Drawing Board ends before the code. Proving Ground makes the tests of that code fast and worth trusting. Each works without the other.
+[Proving Ground](https://github.com/krzysztofdudek/ProvingGround) is the sister skill. Drawing Board ends before the code. Proving Ground makes the tests of that code fast and worth trusting. It also says how to build the map that Drawing Board reads, and the gallery where a new look is drawn. Each works without the other.
 
 ## How I tried it
 
-I gave 0.1.0 and this version the same invented requests, in English. The project was invented too: a small command-line tool with the book of a village apple press. Sonnet 5.6 at low effort did the work, in 20 sessions with each version. Each session was one request, and none went past the agent's first answer.
+I gave 0.1.0 and 0.2.0 the same invented requests, in English. I have not repeated this with 0.3.0. The project was invented too: a small command-line tool with the book of a village apple press. Sonnet 5.6 at low effort did the work, in 20 sessions with each version. Each session was one request, and none went past the agent's first answer.
 
 What I saw:
 
 - **A small change did not cost more.** I asked for a list sorted by name, and for a wrong total to be put right. Together they cost about 9 percent less than with 0.1.0. No agent called a second one.
-- **The agent asked before it touched what people have.** Two requests hid a danger that the design did not mention. One would have wiped bills that nobody had paid yet. The other would have changed bills that were already paid. In all 8 sessions with this version the agent held that part back and asked. Nothing was lost.
+- **The agent asked before it touched what people have.** Two requests hid a danger that the design did not mention. One would have wiped bills that nobody had paid yet. The other would have changed bills that were already paid. In all 8 sessions with 0.2.0 the agent held that part back and asked. Nothing was lost.
 - **You may get a question where you expected a finished command.** In 5 of those 8 sessions the agent built nothing before my answer. In the other 3 it built only the safe part.
 - **The new lines opened the skill** when the request did not name it. The old ones did not. Each version came with its own lines, so I cannot tell how much of that is the text of the skill.
 - **They opened it in Polish and on Opus too.** I gave Opus 5.6 at high effort four more requests, in Polish, and none named the skill. It opened the skill first each time. I cut these sessions once it had opened, so they say nothing about the work itself.
@@ -128,11 +128,11 @@ What I did not see:
 - What the agent does after you answer.
 - How Opus does the work, and how the work goes in another language than English.
 - A large project or a long conversation.
-- Whether this version is safer than 0.1.0. A fault that shows in one session out of ten gets through 8 clean sessions about 4 times out of 10.
+- Whether 0.2.0 is safer than 0.1.0. A fault that shows in one session out of ten gets through 8 clean sessions about 4 times out of 10.
 
 ## Limits
 
-- I wrote this version after reading what agents did with 0.1.0 in my own projects during its first day. I have not used it in a real project yet.
+- I wrote 0.2.0 after reading what agents did with 0.1.0 in my own projects during its first day. What 0.3.0 says about a map comes from one design in one web application, made before these words were written. No agent has worked by them yet.
 - I cannot say that a design made this way saves work later. In one project, reviewers corrected most parts that were built from a design, and most repairs that had none.
 - The limit of 5,000 words is a guess. I have not measured it.
 - Lawcheck knows who uses whom only in [the languages it reads](https://github.com/krzysztofdudek/Lawcheck/blob/main/docs/languages.md). In others the law can still say where files go.

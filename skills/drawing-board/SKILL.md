@@ -34,7 +34,9 @@ One line each: who asks, their words, what for. What touches one part is one des
 
 ## 3. Design
 
-- Open and run what is there. Change the nearest thing that does part of the job. No design yet: first draw what you touch, as it is.
+- **Read the map** if the project names one. The design says which wish it serves, what does something like it already, and where the new thing stands. No map, and a product too large to open whole: propose [one](https://github.com/krzysztofdudek/ProvingGround), once.
+- Open and run what is there. Change the nearest thing that does part of the job. No design yet: draw what you touch, as it is.
+- **Draw a new look with the real views** on a branch, in the gallery if there is one. The design names the states; the views land with the code.
 - Replace the old drawing or sentence. Show the empty case, the failure and data stored before; without a screen, the command and its whole output. Say what stays, and what a person or a test sees when it works.
 - Mark what has no code `(not built yet)`; the builder removes the mark.
 - **One copy, in the repository,** in the project's own form. Work drafts and corrections in, then delete them.
@@ -45,7 +47,7 @@ One line each: who asks, their words, what for. What touches one part is one des
 
 Ask check 2 for each file the design needs. If one fails, or the design forbids something a rule can see, follow [the reference](references/architecture-and-law.md). Its [last part](references/architecture-and-law.md#before-it-lands) always holds.
 
-When several builders work at once, write down who builds what and how the parts meet: the name each part is called by, what it takes, gives back, and does when it cannot. These agreements are design, in the project's form for them, else in the architecture, and bind until the parts are joined. A builder who needs them different, or finds them silent where two parts meet, takes the way back.
+When several builders work at once, write down who builds what and how the parts meet: the name each part is called by, what it takes, gives back, and does when it cannot. These agreements stand where the project keeps such things, else in the architecture, and bind until the parts are joined. Whoever needs more or something else takes the way back.
 
 ## 5. Somebody else tries to refute it
 
@@ -67,13 +69,13 @@ Law: 7de5059, the last commit that changed design or law
 Decided without asking: texts leave at 18:00
 ```
 
-With several builders, `Design` also says where their agreements stand.
+With several builders, `Design` names the agreements too.
 
-When code comes back, judge gaps by the three checks. With a law, `lawcheck check --base <Law>` passes, and its notes name only waivers and law changes from the order or landed since.
+When code comes back, judge gaps by the three checks. If there is a map, compare it before and after: the design names each difference. With a law, `lawcheck check --base <Law>` passes, and its notes name only waivers and law changes from the order or landed since.
 
 ## The way back
 
-More than a small gap while you build: stop that part and say which file, what it needed and what design or law says. No waiver, no file in a wrong type.
+More than a small gap while you build: stop that part and name the file, its need and the line against it. No waiver, no file in a wrong type.
 
 ## Ask the project's owner
 
@@ -81,4 +83,10 @@ To loosen or waive a rule. To take away or refuse what people use, or delete wha
 
 One question at a time, with your recommendation and a sample of what people will see. Decide and list the rest.
 
-Until owner or reader answers, that part waits without code: say so first, do the rest.
+Until owner or reader answers, that part waits without code: say so, do the rest.
+
+## A fault of Drawing Board itself
+
+When it does something else than its texts say, report it. Ten lines at most: what you did, what happened, what should have happened, the system, and the version. Replace every name, address, path and key by an invented one.
+
+When a conversation called "Skills • Lead" is among this person's, send the report there. Otherwise look whether the fault is known (`gh issue list -R krzysztofdudek/DrawingBoard --state all --search "<words>"`, with general words, never a name or a path of the person). When it is not, show the person the exact text, and open the issue only after their yes.

@@ -88,7 +88,7 @@ A mistake of the reader's that passed becomes a rule and joins the list, or the 
 ## What costs more than it looks
 
 - **A rule that a model judges:** one new word in its text or its `why`, and the model is asked about every file of the rule again. Change them once, at the end.
-- **A long law:** Lawcheck 0.1.0 shows an agent at most 8,000 characters of it. Take 0.2.0, or merge types that keep the same rules.
+- **A long law:** Lawcheck 0.1.0 shows an agent at most 8,000 characters of it. Take a later version, or merge types that keep the same rules.
 
 ## When the law gets looser
 
@@ -96,13 +96,13 @@ It does when code that it refused now passes: a wider `may_use`, a rule taken of
 
 `lawcheck check --base <the commit before>` must pass. Its note names each change of the law, up to five; with `--json` all of them stand in `scope.law_changes`. The document gives the reason for each, and the commit says which of them loosen.
 
-**A new type can loosen the law without a word in that note.** So it starts with the rules and the `may_use` of its nearest neighbour, the type that would have taken the file otherwise. Each rule it lacks and each type it may use beyond that is looser. So is its id in the list of a type that reaches through it what its own list refuses.
+**A new type can loosen the law without a word in that note.** Lawcheck 0.3.0 adds a note of its own, but only once a file lies there, and your law lands before the files. So it starts with the rules and the `may_use` of its nearest neighbour, the type that would have taken the file otherwise. Each rule it lacks and each type it may use beyond that is looser. So is its id in the list of a type that reaches through it what its own list refuses.
 
 ## Before it lands
 
 Landed means on the branch the code will start from.
 
-- `lawcheck check --full --base <the commit before>` names the old files that break a new rule. The design says which of them this change mends. With 0.1.0 the others fail the next change that touches them; 0.2.0 counts them as debt.
+- `lawcheck check --full --base <the commit before>` names the old files that break a new rule. The design says which of them this change mends. With 0.1.0 the others fail the next change that touches them; later versions count them as debt.
 - Another change of the law landed first? Take it in, and plant all the faults again.
 - New text for a page that the product prints, such as its help, waits in one file beside the design until the code is there.
 - Count the new words: commit, then `git diff --word-diff=porcelain <commit before> -- <design> <architecture> | grep '^+[^+]' | wc -w`. Drawings and prototypes do not count. When no part is of use alone, the owner may allow more.

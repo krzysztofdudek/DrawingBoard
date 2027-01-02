@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.3.0 (2027-01-02)
+
+### Added
+
+- If your product has a map, the agent reads it before it designs. The design says which wish of a person it serves, what does something like it already, and where the new thing stands. When the code comes back, the agent compares the map before and after. Without a map it works as before, and for a large product it may propose one. [Proving Ground](https://github.com/krzysztofdudek/ProvingGround) says how to build it.
+- The agent draws a new look with the real screens of your application, on a branch.
+- How an agent reports a fault of this skill. It shows you the exact text before it opens an issue.
+
+### Fixed
+
+- The page on architecture and law did not know the note that Lawcheck 0.3.0 prints about a looser type. It now says when that note stays silent.
+
 ## 0.2.0 (2026-12-27)
 
 ### Before you upgrade
